@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Computer Science and Engineering",
+    "universityFee": 5000,
+    "departmentFee": 2000,
+    "facultyFee": 1000,
+    "hallFee": 500
+  },
+  {
+    "name": "Electrical and Electronic Engineering",
+    "universityFee": 5200,
+    "departmentFee": 2100,
+    "facultyFee": 1100,
+    "hallFee": 600
+  },
+  {
+    "name": "Civil Engineering",
+    "universityFee": 4800,
+    "departmentFee": 1900,
+    "facultyFee": 900,
+    "hallFee": 400
+  },
+  {
+    "name": "Mathematics",
+    "universityFee": 3500,
+    "departmentFee": 1500,
+    "facultyFee": 800,
+    "hallFee": 400
+  },
+  {
+    "name": "Physics",
+    "universityFee": 3600,
+    "departmentFee": 1600,
+    "facultyFee": 850,
+    "hallFee": 450
+  }
+]
